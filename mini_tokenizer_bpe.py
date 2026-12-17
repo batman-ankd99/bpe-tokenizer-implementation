@@ -43,8 +43,8 @@ def decode(ids):
     token_byte_list = []
     for id in ids:
         token_byte_list.append(vocab[id])
-    token_byte_list_mod = bytes(token_byte_list)
-    return ''.join(token_byte_list_mod).decode("utf-8")
+    token_byte_list_mod = b''.join(token_byte_list)
+    return token_byte_list_mod.decode("utf-8")
 
 def encode(text):
     tokens = list(text.encode("utf-8"))
